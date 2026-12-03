@@ -1,0 +1,5 @@
+.env
+node_modules/
+tmp/
+*.mp4
+*.json.key
